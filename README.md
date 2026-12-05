@@ -521,7 +521,7 @@ body
 ```
 
 ## OUTPUT:
-![alt text](image.png)
+!<img width="1920" height="1020" alt="Screenshot 2026-12-05 105724" src="https://github.com/user-attachments/assets/e1db004a-aac7-41bb-9c6a-ee6465cd6670" />
 ![alt text](image-1.png)
 ![alt text](image-2.png)
 ![alt text](image-3.png)
