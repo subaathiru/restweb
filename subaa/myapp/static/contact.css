@@ -1,0 +1,50 @@
+.header
+{
+    display: flex;
+    border: 3px solid rgb(175,111,33);
+    padding: 18px;
+    background: rgb(54, 80, 121);
+    position:fixed;
+    width: 100%;
+    top: 0;
+    justify-content: space-around;
+    left: 0;
+}
+a
+{
+    text-decoration: none;
+    color: rgb(73,221,177);
+}
+.card
+{
+    margin:40px;
+    display: flex;
+    flex-direction: column;
+    border: 2px solid rgb(105,65,1);
+    text-align: center;
+    background: rgb(165,115,7);  
+    border-radius: 20px;
+    padding: 5px;
+}
+footer
+{
+    position: fixed;
+    bottom: 0;
+    background:wheat;
+    width: 100%;
+    left: 0;
+}
+body
+{
+    background-image: url(meow1.jpg);
+    background-size: cover;
+}
+.parent-card
+{
+    display: flex;
+    justify-content: center;
+}
+.font
+{
+    font-size: 60px;
+}
